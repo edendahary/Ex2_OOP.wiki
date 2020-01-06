@@ -1,1 +1,1 @@
-# Welcome to the Ex2_OOP_New wiki!
+# Welcome to the Ex2_OOP wiki!
